@@ -132,6 +132,13 @@ Stated plainly, because a page called Evidence that only lists wins is marketing
   happens at 400.
 - **Time.** The continuous agents have weeks of history, not months. Their real
   risk is noise, and noise is only visible over time.
+- **The Regeneration Test has never been run on the stateful system.** Its
+  harness works and has been exercised with the same implementation on both
+  sides, which proves the plumbing and nothing about the knowledge. The person
+  who built it cannot run it honestly, because any regeneration produced by
+  someone who knows what the code says is contaminated. The
+  [protocol](https://github.com/tysoncung/regen-engineering-stateful/blob/main/REGENERATION-TEST.md)
+  takes about an hour and is open to anyone who did not write it.
 - **Other people.** Every result on this page was produced by one person on their
   own systems. That is the weakest thing about all of it, and the reason
   [field reports](https://github.com/tysoncung/regen.engineering/issues/new?template=field-report.md),
