@@ -24,16 +24,19 @@ Astro renders `MANIFESTO.md` into a single static page. No JavaScript is shipped
 
 ## Deployment
 
-Cloudflare Pages builds from `main` automatically.
+The site is a Cloudflare Worker with static assets (see `wrangler.jsonc`). Cloudflare Workers Builds builds and deploys `main` automatically, and runs a build check on other branches. `npm run deploy` does the same by hand.
 
 | Setting | Value |
 |---|---|
 | Build command | `npm run build` |
 | Output directory | `dist` |
+| Node version | `.node-version` (Astro 7.4 needs Node 22.23.4 or later) |
+
+`wrangler` is held at 4.170.0 in the lockfile because 4.171.0 fails this build; see [#15](https://github.com/tysoncung/regen.engineering/issues/15).
 
 ## Contributing
 
-The manifesto is version 0.1 and is meant to be argued with. Open an issue for disagreements, or a pull request for corrections. Substantial changes to the methodology will go through the REP (Regen Engineering Proposal) process once it exists.
+The manifesto is a draft (the current version is at the top of [MANIFESTO.md](MANIFESTO.md)) and is meant to be argued with. Open an issue for disagreements, or a pull request for corrections. Substantial changes to the methodology go through the REP (Regen Engineering Proposal) process described in [reps/](reps/README.md).
 
 ## Licence
 

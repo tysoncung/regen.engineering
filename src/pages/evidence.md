@@ -62,7 +62,8 @@ noise rather than cost, since agents filing proposals nobody reads are worse tha
 no agents, and measuring that takes a month of quiet weeks. It has not been
 measured. The headline catch also exists because a person made the mistake it
 caught, which is useful and is not the same as catching one that would have been
-there anyway.
+there anyway. The schedule itself stopped in October 2026, which is
+recorded under what is still unproven, below.
 
 [Findings](https://github.com/tysoncung/simple-cmdb/blob/main/docs/2026-08-06-librarian-findings.md) ·
 [REP-0006](https://github.com/tysoncung/regen.engineering/blob/main/reps/REP-0006-continuous-knowledge-operations.md)
@@ -130,8 +131,14 @@ Stated plainly, because a page called Evidence that only lists wins is marketing
 
 - **Scale.** The largest tree here is 38 items and one module. Nothing says what
   happens at 400.
-- **Time.** The continuous agents have weeks of history, not months. Their real
-  risk is noise, and noise is only visible over time.
+- **Time.** The continuous agents ran weekly from early August to mid-October
+  2026 and then stopped. GitHub disables scheduled workflows in a repository
+  that has had no activity for 60 days, the repositories had gone quiet, and
+  nothing reported that the watchers were off. As of 2026-12-07 they are not
+  running. That is the failure they were built to catch, applied to the agents
+  themselves, and it is [tracked in the open](https://github.com/tysoncung/regen.engineering/issues/12).
+  Their real risk is still noise. About ten unattended weeks of reports now
+  exist and [have not yet been read for it](https://github.com/tysoncung/regen.engineering/issues/19).
 - **The Regeneration Test has never been run on the stateful system.** Its
   harness works and has been exercised with the same implementation on both
   sides, which proves the plumbing and nothing about the knowledge. The person
